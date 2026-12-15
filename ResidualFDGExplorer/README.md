@@ -7,6 +7,10 @@
 ## Purpose
 Demonstrates how leftover `[18F]FDG` activity affects a subsequent `[18F]SiFAlin-TATE` PET scan when the inter-scan delay is shortened, and when simple image subtraction fails due to uptake changes (`g != 1`), spatial misalignment, or noise amplification.
 
+![Residual FDG Contamination in Same-Day SiFAlin-TATE PET](graphical_abstract_full.png)
+
+![Synthetic Demonstration: Residual FDG at Shorter Delays](graphical_abstract.png)
+
 ## Files
 - `ResidualFDGExplorer.py` — 3D Slicer scripted module (UI, slice views, lesion table, delay-sweep plot, CSV export, screenshot capture).
 - `physics.py` — Pure-NumPy analytical decay, mixing, subvoxel shift, correction, phantom, blur, and noise model.

@@ -6,6 +6,12 @@
 
 A **3D Slicer** scripted Python module demonstrating how leftover `[18F]FDG` activity affects a subsequent same-day `[18F]SiFAlin-TATE` PET scan when the inter-scan delay is shortened, and when simple decay-scaled subtraction breaks down.
 
+## Graphical Abstract
+
+![Residual FDG Contamination in Same-Day SiFAlin-TATE PET](ResidualFDGExplorer/graphical_abstract_full.png)
+
+![Synthetic Demonstration: Residual FDG at Shorter Delays](ResidualFDGExplorer/graphical_abstract.png)
+
 ## Structure
 - `ResidualFDGExplorer/ResidualFDGExplorer.py` — 3D Slicer module (controls, synchronized slice views, lesion metrics table, delay-sweep plot, PNG screenshot & CSV export).
 - `ResidualFDGExplorer/physics.py` — Pure-NumPy analytical decay, mixing, subvoxel shift, correction, `128³` (`2 mm` voxel) liver phantom, `4 mm` FWHM blur, and noise model.
